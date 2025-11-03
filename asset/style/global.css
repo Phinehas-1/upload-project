@@ -1,0 +1,48 @@
+@font-face {
+  font-family: joseph-font;
+  src: url("../font/Yrsa/Yrsa-VariableFont_wght.ttf");
+}
+
+p span {
+  color: blue;
+}
+body > span {
+  color: yellow;
+}
+p + p {
+  color: green;
+}
+body {
+  font-family: joseph-font, Verdana, Geneva, Tahoma, sans-serif;
+  word-spacing: 2px;
+  margin-top: 0px;
+}
+h1{
+    text-align: center;
+    margin-top: 0px;
+    
+}
+main{
+    padding-left: 15px;
+    padding-bottom: 15px;
+    padding-right: 15px;
+    padding-top: 15px;
+    border-top-style: double;
+    border-top-width: 15px;
+    border-bottom-style: double;
+    border-bottom-width: 15px;
+    border-left-style: double;
+    border-left-width: 15px;
+    border-right-style: double;
+    border-right-width: 15px;
+    max-width: 850px;
+    box-sizing: border-box;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+header{
+    background-color: antiquewhite;
+    height: 50px;
+    padding-top: 150px;
+}

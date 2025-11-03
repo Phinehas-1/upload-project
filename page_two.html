@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./asset/style/global.css">
+  </head>
+  <body>
+    <header id="main_header">
+      <h1>Page 2: Basic <span class="keyword">HTML</span> Elements</h1>
+    </header>
+    <main>
+      <section id="essential_tags">
+        <h2>Essential <span class="keyword">HTML</span> Tags</h2>
+        <p>
+          There are several key HTML tags that every web developer should know. The tag is used to create links, allowing users to navigate between web pages. Images are added using the tag,
+          which requires a src attribute to specify the image's source.
+        </p>
+        <img src="./image/art 5.png" alt="" width="150" />
+      </section>
+      <secton id="lists_intro">
+        <h2>Lists</h2>
+        <p>
+          Lists are another crucial component, created using for unordered lists and for ordered lists, with individual list items defined by the tag. Tables are structured using the tag,
+          with rows defined by, and cells by and.
+        </p>
+        <ul>
+          <li>Apples</li>
+          <li>Oranges</li>
+        </ul>
+        <ol>
+          <li>First</li>
+          <li>Second</li>
+          <li>Third</li>
+        </ol>
+      </secton>
+      <section id="table_div">
+        <h2>Tables in <span>HTML</span></h2>
+        <table border="1" style="border-collapse: collapse; width: 500px">
+          <caption>
+            Table of Food Prices
+          </caption>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Item</th>
+              <th>Price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td rowspan="2">Fruit</td>
+              <td>Apple</td>
+              <td>2000</td>
+            </tr>
+            <tr>
+              <td>Banana</td>
+              <td>6000</td>
+            </tr>
+            <tr>
+              <td>Vegetable</td>
+              <td>Tomato</td>
+              <td>6000</td>
+            </tr>
+            <tr>
+              <td rowspan="3">Tuber</td>
+              <td>Cassava</td>
+              <td>2000</td>
+            </tr>
+            <tr>
+              <td>Sweet Potato</td>
+              <td>4000</td>
+            </tr>
+            <tr>
+              <td>Yam</td>
+              <td>10000</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th colspan="2">Total Price</th>
+              <td>30000</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+    </main>
+    <nav id="site_nav">Go to: <a href="index.html">Home</a> | <a href="page_three.html">Page 3</a> Copyright Ijeoma Chikere 2025</nav>
+  </body>
+</html>
